@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Rajdarshan 👋
+# Hey, I'm Darshan 👋
 
 ### Data Engineer · Building dependable data products from raw data
 
