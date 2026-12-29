@@ -4,7 +4,7 @@
 
 ### Turning raw data into trusted, decision-ready products ⚡
 
-**6 years overall experience** &nbsp;·&nbsp; **3.6 years in Data Engineering**
+**6 years overall experience** &nbsp;·&nbsp; **5 years in Data Engineering**
 
 [![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](#toolkit)
 [![Databricks](https://img.shields.io/badge/Databricks-EF3E2F?style=for-the-badge&logo=databricks&logoColor=white)](#toolkit)
